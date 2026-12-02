@@ -4,7 +4,7 @@ Frontend-разработчик, 4 года коммерческого опыт�
 
 Делаю клиентскую часть продуктов: архитектура, данные, производительность. Не «сверстал по макету», а «разобрался, почему грузится 3 секунды, и сделал 1,5».
 
-**Сейчас:** клиентская часть SaaS-сервиса [Kira](https://kira.pw) — ~80 000 MAU.
+**Сейчас:** клиентская часть B2B-портала поставщиков и производителей [Kira](https://kira.pw) — каталог на ~50 000 SKU.
 **Открыт к:** middle-позициям React / TypeScript, Москва или удалёнка.
 
 ---
@@ -24,7 +24,7 @@ Real-time мессенджер: личные и групповые чаты, с�
 `React` `TypeScript` `Yandex Maps API`
 
 **[kira-admin](https://github.com/1manariii/kira-admin)**
-Админ-панель сервиса Kira: SSR, таблицы данных, графики, real-time по WebSocket.
+Админ-панель B2B-портала Kira: SSR, таблицы данных, графики, real-time по WebSocket.
 `React Router 7` `TypeScript` `TanStack Query` `MUI` `Zustand` `Docker`
 
 ---
