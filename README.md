@@ -1,35 +1,42 @@
-<h1 align="center">Hi there, I'm <a href="https://t.me/imanariii" target="_blank">Tan</a> 
-<img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1>
-<h3 align="center"> I love Front-End and Back-End development. </h3>
-<h3 align="center"> click on the name above to contact me. </h3>
-<h3 align="center"> My profile <a href="https://www.codewars.com/users/1manariii" target="_blank">CodeWars</a>
-<img src="https://www.codewars.com/packs/assets/og-image.7f5134fb.png" height="32" width='64' />
-</h3>
+# Тангатар Сангишиев
 
+Frontend-разработчик, 4 года коммерческого опыта. React, TypeScript, SSR.
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2000&pause=1000&color=00F7E9&left=true&width=435&lines=My+stack%3A)](https://git.io/typing-svg)
+Делаю клиентскую часть продуктов: архитектура, данные, производительность. Не «сверстал по макету», а «разобрался, почему грузится 3 секунды, и сделал 1,5».
 
-<h3 align="left">💾 Databases</h3>
+**Сейчас:** клиентская часть SaaS-сервиса [Kira](https://kira.pw) — ~80 000 MAU.
+**Открыт к:** middle-позициям React / TypeScript, Москва или удалёнка.
 
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+---
 
-<h3 align="left">📚 Languages, Frameworks, Platforms and Libraries</h3>
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original-wordmark.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-<!--   <img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="Redux" alt="Redux " width="40" height="40"/>&nbsp; -->
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp; 
-    <img src="https://github.com/devicons/devicon/blob/master/icons/materialui/materialui-original.svg" title="Material UI" alt="Material UI" width="40" height="40"/>&nbsp;
-    <br>
-    <br>
-    <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/express/express-original-wordmark.svg" title="Express" alt="Express" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" **alt="Git" width="40" height="40"/>
+### Проекты
 
-</div>
-<h3 align="left">💻 IDEs/Editors</h3>
+**[mini-crm](https://github.com/1manariii/mini-crm)** · [демо](https://mini-crm-two-theta.vercel.app)
+CRM для строительной компании: задачи по объектам, цикл статусов с историей, права на уровне базы.
+`React` `TypeScript` `Vite` `FSD` `Supabase` `PostgreSQL RLS`
 
-![WebStorm](https://img.shields.io/badge/webstorm-143?style=for-the-badge&logo=webstorm&logoColor=white&color=black)
+**[messenger-backend](https://github.com/1manariii/messenger-backend)**
+Real-time мессенджер: личные и групповые чаты, статусы доставки, индикатор набора, загрузка изображений.
+`TypeScript` `Node.js` `Express` `Socket.IO` `JWT` `PostgreSQL`
+
+**[yandex-map-clusterer](https://github.com/1manariii/yandex-map-clusterer)**
+Кластеризация маркеров на Яндекс.Картах 3.0: кастомный рендер маркеров и кластеров, две темы, адаптив.
+`React` `TypeScript` `Yandex Maps API`
+
+**[kira-admin](https://github.com/1manariii/kira-admin)**
+Админ-панель сервиса Kira: SSR, таблицы данных, графики, real-time по WebSocket.
+`React Router 7` `TypeScript` `TanStack Query` `MUI` `Zustand` `Docker`
+
+---
+
+### Стек
+
+**Основное:** React · TypeScript · TanStack Query · Vite · Webpack · FSD · SSR · Jest / React Testing Library · CI/CD · Git
+
+**Дополнительно:** Node.js · Express · Socket.IO · PostgreSQL · Supabase · Docker
+
+---
+
+### Связаться
+
+[Telegram](https://t.me/imanariii) · [sangishievt@gmail.com](mailto:sangishievt@gmail.com) · [CodeWars](https://www.codewars.com/users/1manariii)
